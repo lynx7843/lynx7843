@@ -1,115 +1,21 @@
-<table>
-  <tr>
-    <td width="38%" align="center" valign="top">
-      <img src="img/lynx-ascii.png" width="100%" alt="lynx" />
-      <br/><br/>
-      <h2>Hi, I'm Dilan</h2>
-      <p>
-        <img src="https://img.shields.io/badge/Systems-Engineering-00A4DC?style=flat-square&labelColor=0B2B36" alt="Systems Engineering" />
-        <img src="https://img.shields.io/badge/Networking-Infrastructure-00A4DC?style=flat-square&labelColor=0B2B36" alt="Networking" />
-        <img src="https://img.shields.io/badge/Self--Hosted-Homelab-00A4DC?style=flat-square&labelColor=0B2B36" alt="Homelab" />
-      </p>
-    </td>
-    <td width="62%" valign="top">
-      <h2>Tech Stack</h2>
-      <p><b>Languages</b><br/>
-        <img src="https://img.shields.io/badge/C-00A4DC?style=flat-square&logo=c&logoColor=white" alt="C" />
-        <img src="https://img.shields.io/badge/C%23-00A4DC?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-        <img src="https://img.shields.io/badge/C++-00A4DC?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++" />
-        <img src="https://img.shields.io/badge/Dart-00A4DC?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-        <img src="https://img.shields.io/badge/Go-00A4DC?style=flat-square&logo=go&logoColor=white" alt="Go" />
-        <img src="https://img.shields.io/badge/Java-00A4DC?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
-        <img src="https://img.shields.io/badge/JavaScript-00A4DC?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Kotlin-00A4DC?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-        <img src="https://img.shields.io/badge/PHP-00A4DC?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-        <img src="https://img.shields.io/badge/Python-00A4DC?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Swift-00A4DC?style=flat-square&logo=swift&logoColor=white" alt="Swift" />
-      </p>
-      <p><b>Scripting &amp; Shell</b><br/>
-        <img src="https://img.shields.io/badge/Bash-00A4DC?style=flat-square&logo=gnu-bash&logoColor=white" alt="Bash" />
-        <img src="https://img.shields.io/badge/PowerShell-00A4DC?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
-        <img src="https://img.shields.io/badge/Windows%20Terminal-00A4DC?style=flat-square&logo=windows-terminal&logoColor=white" alt="Windows Terminal" />
-      </p>
-      <p><b>Frontend</b><br/>
-        <img src="https://img.shields.io/badge/HTML5-00A4DC?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-        <img src="https://img.shields.io/badge/React-00A4DC?style=flat-square&logo=react&logoColor=white" alt="React" />
-        <img src="https://img.shields.io/badge/Bootstrap-00A4DC?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-        <img src="https://img.shields.io/badge/TailwindCSS-00A4DC?style=flat-square&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
-        <img src="https://img.shields.io/badge/Three.js-00A4DC?style=flat-square&logo=three.js&logoColor=white" alt="Three.js" />
-        <img src="https://img.shields.io/badge/Vite-00A4DC?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
-      </p>
-      <p><b>Backend</b><br/>
-        <img src="https://img.shields.io/badge/.NET-00A4DC?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
-        <img src="https://img.shields.io/badge/Node.js-00A4DC?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Apache-00A4DC?style=flat-square&logo=apache&logoColor=white" alt="Apache" />
-        <img src="https://img.shields.io/badge/Tomcat-00A4DC?style=flat-square&logo=apache-tomcat&logoColor=white" alt="Tomcat" />
-        <img src="https://img.shields.io/badge/Maven-00A4DC?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven" />
-        <img src="https://img.shields.io/badge/JWT-00A4DC?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-        <img src="https://img.shields.io/badge/NPM-00A4DC?style=flat-square&logo=npm&logoColor=white" alt="NPM" />
-      </p>
-      <p><b>Databases</b><br/>
-        <img src="https://img.shields.io/badge/DynamoDB-00A4DC?style=flat-square&logo=amazondynamodb&logoColor=white" alt="DynamoDB" />
-        <img src="https://img.shields.io/badge/SQL%20Server-00A4DC?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-        <img src="https://img.shields.io/badge/MongoDB-00A4DC?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/MySQL-00A4DC?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-        <img src="https://img.shields.io/badge/PostgreSQL-00A4DC?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      </p>
-      <p><b>Cloud &amp; Infrastructure</b><br/>
-        <img src="https://img.shields.io/badge/AWS-00A4DC?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-        <img src="https://img.shields.io/badge/Cloudflare-00A4DC?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-        <img src="https://img.shields.io/badge/Firebase-00A4DC?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />
-        <img src="https://img.shields.io/badge/Docker-00A4DC?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/Kubernetes-00A4DC?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-      </p>
-      <p><b>Tools &amp; DevOps</b><br/>
-        <img src="https://img.shields.io/badge/Git-00A4DC?style=flat-square&logo=git&logoColor=white" alt="Git" />
-        <img src="https://img.shields.io/badge/GitHub-00A4DC?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-        <img src="https://img.shields.io/badge/Postman-00A4DC?style=flat-square&logo=postman&logoColor=white" alt="Postman" />
-        <img src="https://img.shields.io/badge/Arduino-00A4DC?style=flat-square&logo=arduino&logoColor=white" alt="Arduino" />
-      </p>
-      <p><b>Media &amp; Design</b><br/>
-        <img src="https://img.shields.io/badge/Jellyfin-00A4DC?style=flat-square&logo=jellyfin&logoColor=white" alt="Jellyfin" />
-        <img src="https://img.shields.io/badge/Plex-00A4DC?style=flat-square&logo=plex&logoColor=white" alt="Plex" />
-        <img src="https://img.shields.io/badge/Canva-00A4DC?style=flat-square&logo=canva&logoColor=white" alt="Canva" />
-        <img src="https://img.shields.io/badge/GIMP-00A4DC?style=flat-square&logo=gimp&logoColor=white" alt="GIMP" />
-        <img src="https://img.shields.io/badge/Inkscape-00A4DC?style=flat-square&logo=inkscape&logoColor=white" alt="Inkscape" />
-      </p>
-    </td>
-  </tr>
-</table>
+<!-- Banner: "lol" by @mohamedymay7 (MIT), https://21st.dev/@mohamedymay7/components/lol -->
+<img src="img/banner.gif" width="100%" alt="Two dithered hands reaching toward each other" />
 
----
+<p>
+<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/name-dark.svg" />
+  <img src="img/name-light.svg" height="54" alt="Hi, I'm Dilan" />
+</picture>
+</p>
 
-### About
-
-> I am a technology-focused student with a strong interest in systems engineering, networking, and software development.
-My work centers around building practical, scalable solutions across software platforms, infrastructure environments, and embedded systems.
+I am a technology-focused student with a strong interest in systems engineering, networking, and software development. My work centers around building practical, scalable solutions across software platforms, infrastructure environments, and embedded systems.
 
 I am currently developing a self-hosted homelab designed to operate as a:
 
 - Network Attached Storage (NAS) platform
 - Smart home automation hub
 - Local AI processing environment
-
-<div align="center">
-    <a href="https://trophy.ryglcloud.net/?username=lynx7843">
-        <img src="https://trophy.ryglcloud.net/?username=lynx7843&theme=nord&row=1&column=7&margin-h=15&margin-w=5&no-bg=true&no-frame=true" alt="TROPHY" width="84%" />
-    </a>
-</div>
-
----
-
-### GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=lynx7843&include_all_commits=false&count_private=false&hide_border=true&bg_color=0D1117&title_color=00A4DC&icon_color=00A4DC&text_color=9FD8EC" alt="stats" height="170" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=lynx7843&layout=compact&hide_border=true&bg_color=0D1117&title_color=00A4DC&text_color=9FD8EC" alt="top languages" height="170" />
-  <br/>
-  <img src="https://github-readme-streak-stats-1-m3sb.onrender.com/?user=lynx7843&hide_border=true&background=0D1117&ring=00A4DC&fire=00A4DC&currStreakLabel=00A4DC&sideLabels=00A4DC&currStreakNum=9FD8EC&sideNums=9FD8EC&dates=9FD8EC&stroke=00A4DC" alt="streak" height="170" />
-  <img src="https://github-readme-stats.shion.dev/api/pin/?username=lynx7843&repo=UniRide&hide_border=true&bg_color=0D1117&title_color=00A4DC&icon_color=00A4DC&text_color=9FD8EC" alt="UniRide" height="170" />
-</div>
-
----
 
 ### Areas of Focus
 
@@ -119,12 +25,105 @@ I am currently developing a self-hosted homelab designed to operate as a:
 - Robotics & IoT Systems
 - Self-Hosted Systems / Homelabs
 
----
+### Tech Stack
 
-### One of My Best
+<table>
+  <tr>
+    <td width="22%"><b>Languages</b></td>
+    <td>
+      <img src="img/stack/c.svg" height="30" alt="C" />
+      <img src="img/stack/csharp.svg" height="30" alt="C#" />
+      <img src="img/stack/cplusplus.svg" height="30" alt="C++" />
+      <img src="img/stack/dart.svg" height="30" alt="Dart" />
+      <img src="img/stack/go.svg" height="30" alt="Go" />
+      <img src="img/stack/openjdk.svg" height="30" alt="Java" />
+      <img src="img/stack/javascript.svg" height="30" alt="JavaScript" />
+      <img src="img/stack/kotlin.svg" height="30" alt="Kotlin" />
+      <img src="img/stack/php.svg" height="30" alt="PHP" />
+      <img src="img/stack/python.svg" height="30" alt="Python" />
+      <img src="img/stack/swift.svg" height="30" alt="Swift" />
+    </td>
+  </tr>
+  <tr>
+    <td width="22%"><b>Scripting &amp; Shell</b></td>
+    <td>
+      <img src="img/stack/gnubash.svg" height="30" alt="Bash" />
+      <img src="img/stack/powershell.svg" height="30" alt="PowerShell" />
+      <img src="img/stack/windowsterminal.svg" height="30" alt="Windows Terminal" />
+    </td>
+  </tr>
+  <tr>
+    <td width="22%"><b>Frontend</b></td>
+    <td>
+      <img src="img/stack/html5.svg" height="30" alt="HTML5" />
+      <img src="img/stack/react.svg" height="30" alt="React" />
+      <img src="img/stack/bootstrap.svg" height="30" alt="Bootstrap" />
+      <img src="img/stack/tailwindcss.svg" height="30" alt="TailwindCSS" />
+      <img src="img/stack/threedotjs.svg" height="30" alt="Three.js" />
+      <img src="img/stack/vite.svg" height="30" alt="Vite" />
+    </td>
+  </tr>
+  <tr>
+    <td width="22%"><b>Backend</b></td>
+    <td>
+      <img src="img/stack/dotnet.svg" height="30" alt=".NET" />
+      <img src="img/stack/nodedotjs.svg" height="30" alt="Node.js" />
+      <img src="img/stack/apache.svg" height="30" alt="Apache" />
+      <img src="img/stack/apachetomcat.svg" height="30" alt="Tomcat" />
+      <img src="img/stack/apachemaven.svg" height="30" alt="Maven" />
+      <img src="img/stack/jsonwebtokens.svg" height="30" alt="JWT" />
+      <img src="img/stack/npm.svg" height="30" alt="NPM" />
+    </td>
+  </tr>
+  <tr>
+    <td width="22%"><b>Databases</b></td>
+    <td>
+      <img src="img/stack/amazondynamodb.svg" height="30" alt="DynamoDB" />
+      <img src="img/stack/microsoftsqlserver.svg" height="30" alt="SQL Server" />
+      <img src="img/stack/mongodb.svg" height="30" alt="MongoDB" />
+      <img src="img/stack/mysql.svg" height="30" alt="MySQL" />
+      <img src="img/stack/postgresql.svg" height="30" alt="PostgreSQL" />
+    </td>
+  </tr>
+  <tr>
+    <td width="22%"><b>Cloud &amp; Infrastructure</b></td>
+    <td>
+      <img src="img/stack/amazonaws.svg" height="30" alt="AWS" />
+      <img src="img/stack/cloudflare.svg" height="30" alt="Cloudflare" />
+      <img src="img/stack/firebase.svg" height="30" alt="Firebase" />
+      <img src="img/stack/docker.svg" height="30" alt="Docker" />
+      <img src="img/stack/kubernetes.svg" height="30" alt="Kubernetes" />
+    </td>
+  </tr>
+  <tr>
+    <td width="22%"><b>Tools &amp; DevOps</b></td>
+    <td>
+      <img src="img/stack/git.svg" height="30" alt="Git" />
+      <img src="img/stack/github.svg" height="30" alt="GitHub" />
+      <img src="img/stack/postman.svg" height="30" alt="Postman" />
+      <img src="img/stack/arduino.svg" height="30" alt="Arduino" />
+    </td>
+  </tr>
+  <tr>
+    <td width="22%"><b>Media &amp; Design</b></td>
+    <td>
+      <img src="img/stack/jellyfin.svg" height="30" alt="Jellyfin" />
+      <img src="img/stack/plex.svg" height="30" alt="Plex" />
+      <img src="img/stack/canva.svg" height="30" alt="Canva" />
+      <img src="img/stack/gimp.svg" height="30" alt="GIMP" />
+      <img src="img/stack/inkscape.svg" height="30" alt="Inkscape" />
+    </td>
+  </tr>
+</table>
 
-**UniRide — Smart Travel Companion for University Students**
+### GitHub Stats
 
-> UniRide is a cross-platform travel management system designed specifically for university students. It combines a Flutter mobile app, a React web application, and a hardware-based GPS tracking system to make campus transportation smarter, safer, and more reliable.
-
-[![UniRide](img/uniride.png)](https://github.com/lynx7843/UniRide)
+<!-- The stats and languages cards are redrawn daily by .github/workflows/stats.yml -->
+<div align="center">
+  <img src="img/stats.svg" width="415" alt="GitHub stats" />
+  <img src="https://github-readme-streak-stats-1-m3sb.onrender.com/?user=lynx7843&amp;hide_border=true&amp;border_radius=0&amp;card_width=415&amp;card_height=200&amp;background=000000&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=A3A3A3&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=A3A3A3&amp;stroke=333333&amp;disable_animations=true" width="415" alt="Contribution streak" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="img/languages-narrow.svg" />
+    <img src="img/languages.svg" width="834" alt="Most used languages" />
+  </picture>
+</div>
